@@ -38,6 +38,14 @@
   <remove-project name="platform/build" />
   <remove-project name="platform/bionic" />
   <remove-project name="platform/external/swiftshader" />
+  <remove-project name="platform/prebuilts/clang/host/darwin-x86" />
+  <remove-project name="platform/prebuilts/go/darwin-x86" />
+  <remove-project name="platform/frameworks/layoutlib" />
+
+  <project path="prebuilts/clang/host/linux-arm64" name="studio-clang-linux-arm64" groups="fde" remote="openfde" clone-depth="1" revision="studio-2026.2.3-rc02" />
+  <project path="prebuilts/rust-toolchain/linux-arm64" name="studio-rust-linux-arm64" groups="fde" remote="openfde" clone-depth="1" revision="studio-2026.2.3-rc02" />
+  <project path="prebuilts/go/linux-arm64" name="platform/prebuilts/go/linux-arm64" groups="linux,pdk,tradefed" clone-depth="1" revision="85088d1ab9a678cc8531f9cc05de9fa802f91c58" />
+  <project path="frameworks/layoutlib" name="platform/frameworks/layoutlib" groups="pdk-cw-fs,pdk-fs" revision="1074df6defc96d6e3a6d4a75cb801e6cbb8c4a3d" />
 
   <project path="bionic" name="android_bionic" groups="fde" remote="openfde" />
   <project path="device/openfde/fde" name="device_fde" groups="fde" remote="openfde" />
